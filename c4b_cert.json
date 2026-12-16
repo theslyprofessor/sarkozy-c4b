@@ -1,0 +1,25 @@
+{
+  "problem": "C_4b",
+  "description": "Improved all-scale Furstenberg-Sarkozy lower bound C_4b >= 303230586217/400000000000 = 0.7580764655425 via exact zero-float 9-component budget certification",
+  "alpha": [303230586217, 400000000000],
+  "budget_den": 10000000000000,
+  "budgets_num": {
+    "3": 1819169595928,
+    "7": 857673472042,
+    "11": 1072021150760,
+    "31": 891344280392,
+    "59": 421402868920,
+    "103": 23630392882,
+    "5,43": 264953726399,
+    "19,23": 681334665904,
+    "binary": 1549234502332
+  },
+  "files": {
+    "source": ["naslund-5a83f417.tex", "4472c9a90c6282fb39e6768929c5a0a6ff28c4ec1f8289c89b4f1e16306881c6"],
+    "map_215": ["retimed_joint_prime_grid.txt", "37cdae528cd6c720826979727620462c1df364c40a82181d3e581c5a137f95f1"],
+    "chords_437_gz": ["nested_goal_interleaved_chords.txt.gz", "fcf6ce6dae84fbd54aa2c46be64863fc0027af4cfc95d379164e42cce2370b60"],
+    "binary_cert": ["binary-return-final.json", "f5acb83523ae0fd0e5a91513844586038f2784ec692c51f9918a45730a21a7ca"]
+  },
+  "naslund_archive_sha256": "088f7876b76fd83745932beec88548df796ac02a2c3b66907608c79b721a8295",
+  "binary_depth": 23
+}
